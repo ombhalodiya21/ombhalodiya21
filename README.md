@@ -49,8 +49,7 @@ Household expense and monthly budget tracker.
 
 ## Education & Certifications
 
-**B.Tech in Computer Engineering** — Atmiya University, Rajkot (2023 – 2027, Expected) · CGPA: 7.64 / 10.0  
-*Academic Progression:* 6.95 SGPA (Sem 1) to 8.26 SGPA / 77.57% (Sem 7), with A+ grades in Cloud Computing, Operating Systems, Software Engineering, Machine Learning, and Blockchain. Additional coursework: DevOps for Cloud Computing, Database Management Systems, Data Mining & Warehousing, Information & Network Security.
+**B.Tech in Computer Engineering** — Atmiya University, Rajkot (2023 – 2027)
 
 - **Machine Learning with Python Developer Certification** — freeCodeCamp (Dec 2025, ~300h curriculum) · [Verify](https://freecodecamp.org/certification/fcc-1044dd90-8721-45ba-8b3b-a03106c35f35/machine-learning-with-python-v7)
 - **Introduction to HTML, CSS, and JavaScript** — IBM via Coursera (Mar 2025, 93%) · [Verify](https://www.coursera.org/account/accomplishments/verify/QG4P882EIQDC)
