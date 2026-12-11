@@ -2,7 +2,7 @@
 
 Final-year B.Tech Computer Engineering (2023 – 2027) · Python, SQL, FastAPI, Django & Docker
 
-[LinkedIn](https://www.linkedin.com/in/ombhalodiya) · [Email](mailto:ombhalodiya0118@gmail.com) · [GitHub](https://github.com/ombhalodiya21)
+[LinkedIn](https://www.linkedin.com/in/ombhalodiya) · [Email](mailto:ombhalodiyaa@gmail.com) · [GitHub](https://github.com/ombhalodiya21)
 
 ## About
 
